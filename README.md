@@ -7,8 +7,8 @@ I used the given pictures of a dog and a cat to complete this task. A low-freque
 
 Input images:
 
-Dod(original image): <img width="346" height="305" alt="image" src="https://github.com/user-attachments/assets/beb6a03b-5bc9-4c87-b330-c437f338a125" />
-Cat(original image): <img width="348" height="306" alt="image" src="https://github.com/user-attachments/assets/87d558ca-7f40-486d-b5e2-87c7f2aafa37" />
+ <img width="346" height="305" alt="image" src="https://github.com/user-attachments/assets/beb6a03b-5bc9-4c87-b330-c437f338a125" />
+ <img width="348" height="306" alt="image" src="https://github.com/user-attachments/assets/87d558ca-7f40-486d-b5e2-87c7f2aafa37" />
 
 Realization of the task:
 The code is written in the Python programming language, I first loaded and displayed the original images. Then, for the low-pass filter, I used a 2d Gaussian function and got a blurred image of the dog:
